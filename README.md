@@ -20,12 +20,16 @@ cargo check -p bolum_01
 cargo fmt
 ```
 
+## Tekrar Edilecekler
+
+- [ ] **Bölüm 1.3 — Cargo mantığı:** `Cargo.toml`, `Cargo.lock`, `target/` yapısı ile `cargo check` / `build` / `run` / `--release` komutlarının rolleri.
+
 ## Kitap İlerleme Takibi (Brown Interactive Rust Book)
 
 | Bölüm | Konu | Kaynak | Klasör | Durum |
 | :--- | :--- | :--- | :--- | :--- |
-| 01 | Başlangıç (*Getting Started*) | [Bölüm 1](https://rust-book.cs.brown.edu/ch01-00-getting-started.html) | [bolum_01](./bolum_01) | Devam ediyor |
-| 02 | Tahmin Oyunu (*Programming a Guessing Game*) | [Bölüm 2](https://rust-book.cs.brown.edu/ch02-00-guessing-game-tutorial.html) | — | Bekliyor |
+| 01 | Başlangıç (*Getting Started*) | [Bölüm 1](https://rust-book.cs.brown.edu/ch01-00-getting-started.html) | [bolum_01](./bolum_01) | Tamamlandı |
+| 02 | Tahmin Oyunu (*Programming a Guessing Game*) | [Bölüm 2](https://rust-book.cs.brown.edu/ch02-00-guessing-game-tutorial.html) | [bolum_02](./bolum_02) | Devam ediyor |
 | 03 | Temel Programlama Kavramları (*Common Programming Concepts*) | [Bölüm 3](https://rust-book.cs.brown.edu/ch03-00-common-programming-concepts.html) | — | Bekliyor |
 | 04 | Sahipliği Anlamak (*Understanding Ownership*) | [Bölüm 4](https://rust-book.cs.brown.edu/ch04-00-understanding-ownership.html) | — | Bekliyor |
 | 05 | Yapılar (*Using Structs to Structure Related Data*) | [Bölüm 5](https://rust-book.cs.brown.edu/ch05-00-structs.html) | — | Bekliyor |

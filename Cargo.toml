@@ -2,4 +2,5 @@
 resolver = "3"
 members = [
     "bolum_01",
+    "bolum_02",
 ]
